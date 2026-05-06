@@ -8,3 +8,7 @@ venv/
 *.pyc
 # Ignore Jupyter Notebook checkpoints
 .ipynb_checkpoints/
+
+
+.env
+.env.*

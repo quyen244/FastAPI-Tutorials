@@ -1,2 +1,2 @@
 [tool.fastapi]
-entrypoint = 'lesson4:app'
+entrypoint = 'TakeNote.src.backend.main:app'
