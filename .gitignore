@@ -1,0 +1,10 @@
+__pycache__/ 
+
+data/
+
+venv/
+
+# Ignore all .pyc files
+*.pyc
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
